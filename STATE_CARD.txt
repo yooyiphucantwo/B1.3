@@ -1,0 +1,12 @@
+=== STATE CARD ===
+Goal | Sinh nhật Vy, 3D anime birthday game, night 24–25/01/2027.
+Core rules | GitHub Pages static; Deploy from branch; no Actions/npm/build/server; plain ES modules; pinned CDN; relative paths; .nojekyll; modules <=300 lines; Android Chrome 11–16 landscape; target 30 FPS; on-screen errors; private photos stay on-device; ask for current file before editing existing files.
+Characters and pronouns | Khánh Vy: player, born 25/01/2008, 156 cm/45 kg, gentle, sweet, headstrong; says “Tui”, calls An “Ông”. Phúc An: tag Ansel, born 07/04/2008, 170 cm/55 kg; says “Tôi”, calls Vy “Bà”. Friends speak casually.
+Library versions | Three.js 0.170.0 via jsDelivr import map.
+Files | index.html entry; .nojekyll; css/main.css UI; js/main.js bootstrap; js/modules.js module list; js/core/GameRuntime.js runtime; Renderer.js rendering; PhysicsController.js movement/collision; GameClock.js time; InputController.js controls; InteractionRegistry.js targeting; SettingsStore.js settings; GameUI.js UI; js/world/HouseWorld.js house/yard/sky; js/world/TestRoom.js retained reference; assets/audio/happy-birthday.m4a; assets/images/album, assets/video/living-tv, assets/video/yard-tv, assets/models placeholders.
+Module interfaces and events | HouseWorld(THREE, scene, registry, ui); build(), update(delta), colliders[], unlockShed(). GameRuntime creates HouseWorld and updates it each frame. Registry register/pick/interact API retained.
+Saved-data keys | localStorage sinhnhatvy.settings.v1; graphics, sensitivity, volume, chatEnabled, showFps.
+Builds done | 2/8 (source implemented; Android acceptance not yet verified).
+Known bugs / limits | WebGL2 and CDN/network required. House geometry is procedural; door/window collision is simplified; fans animated visually; no advanced rigid-body physics. 30 FPS on target phones not yet measured. HouseWorld 297 lines.
+Next step | Deploy BUILD 2 and test room access, doors, windows, switches, shed lock, 20 m boundary, and Low FPS on Android.
+=== END ===

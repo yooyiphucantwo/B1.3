@@ -1,0 +1,21 @@
+BUILD 2 SOURCE TEST REPORT
+
+Passed:
+- Node.js syntax check: all 13 JavaScript modules.
+- HouseWorld module length: 297 lines (<=300).
+- Existing module list extended with HouseWorld.
+- Runtime now constructs HouseWorld and calls update(delta).
+- Physics checks a 20 m radial boundary and ignores disabled door colliders.
+- Existing TestRoom.js retained unchanged as a fallback/reference.
+
+Not verified in this environment:
+- Actual Three.js rendering in Chrome Android.
+- Door/window raycast and collider behavior on touch.
+- 30 FPS on a mid-range Android device.
+- CDN availability on the user's network.
+
+Known simplifications:
+- Door and window movement is visual, with simplified collider toggling.
+- Furniture collision uses horizontal AABB footprints.
+- Interior is an open-roof cutaway for visibility.
+- Firefly visibility is approximated from the number of active lamps.
